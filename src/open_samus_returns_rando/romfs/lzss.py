@@ -68,4 +68,4 @@ def lzss_decompress(compressed: bytes) -> bytes | None:
                 decompressed[out] = compressed[index]
 
             control <<= 1
-    return decompressed
+    return bytes(decompressed)
