@@ -525,7 +525,7 @@ dev = [
 requires-dist = [
     { name = "ips-py", specifier = ">=0.1.2" },
     { name = "jsonschema", specifier = ">=4.0.0" },
-    { name = "mercury-engine-data-structures", specifier = ">=0.36.2" },
+    { name = "mercury-engine-data-structures", specifier = "==0.36.2" },
     { name = "mypy", marker = "extra == 'dev'" },
     { name = "pre-commit", marker = "extra == 'dev'" },
     { name = "pytest", marker = "extra == 'dev'" },
