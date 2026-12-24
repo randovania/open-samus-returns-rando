@@ -693,7 +693,7 @@
         },
         {
             "pickup_type": "actor",
-            "caption": "Sent [Item] to [Player].",
+            "caption": "Sent Item to Randovania.",
             "resources": [
                 [
                     {
@@ -707,7 +707,7 @@
                 "actor": "another_pickup35"
             },
             "model": [
-                "offworld_generic"
+                "offworld_randovania"
             ]
         },
         {

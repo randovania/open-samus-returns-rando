@@ -15,7 +15,7 @@ MODEL_ICON_MAPPING = {
     "powerup_aeionreservetank": "item_senergytank",
 
     # offworld
-    "offworld_generic": "item_offworld",
+    "offworld_randovania": "item_offworld",
     "offworld_icemissile": "item_offworld",
     "offworld_powergrip": "item_offworld",
     "offworld_speedbooster":"item_offworld",
