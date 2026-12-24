@@ -475,11 +475,11 @@ ALL_MODEL_DATA: dict[str, ModelData] = {
             "actors/items/powerup_missilelauncher/models/textures/missile_e.bctex",
         ),
     ),
-    "offworld_generic": ModelData(
-        bcmdl_path="actors/items/offworld_generic/models/offworld_generic.bcmdl",
+    "offworld_randovania": ModelData(
+        bcmdl_path="actors/items/offworld_randovania/models/offworld_randovania.bcmdl",
         dependencies=(
-            "actors/items/offworld_generic/models/offworld_generic.bcmdl",
-            "maps/textures/chozoartifactor_o.bctex",
+            "actors/items/offworld_randovania/models/offworld_randovania.bcmdl",
+            "actors/items/offworld_randovania/models/textures/offworldrandovania_d.bctex",
         ),
     ),
     "offworld_icemissile": ModelData(
