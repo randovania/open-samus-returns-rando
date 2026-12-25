@@ -98,7 +98,7 @@
                         "model": {
                             "type": "array",
                             "items": {
-                                "type": "string"
+                                "$ref": "#/$defs/model_name"
                             },
                             "minItems": 1,
                             "description": "A list of model identifiers used by this pickup. Non-progressive items will only have one model identifier."
@@ -942,6 +942,54 @@
                 "t_matad_ambi06",
                 "t_matad_area01_damage",
                 "tank_jingle"
+            ]
+        },
+        "model_name": {
+            "type": "string",
+            "enum": [
+                "itemsphere",
+                "adn",
+                "babyhatchling",
+                "powerup_wavebeam",
+                "powerup_spazerbeam",
+                "powerup_plasmabeam",
+                "powerup_chargebeam",
+                "powerup_icebeam",
+                "powerup_grapplebeam",
+                "powerup_supermissile",
+                "powerup_scanningpulse",
+                "powerup_energyshield",
+                "powerup_energywave",
+                "powerup_phasedisplacement",
+                "powerup_variasuit",
+                "powerup_gravitysuit",
+                "powerup_morphball",
+                "powerup_bomb",
+                "powerup_springball",
+                "powerup_spiderball",
+                "powerup_highjumpboots",
+                "powerup_spacejump",
+                "powerup_screwattack",
+                "item_energytank",
+                "item_senergytank",
+                "item_missiletank",
+                "item_supermissiletank",
+                "item_powerbombtank",
+                "powerup_energyreservetank",
+                "powerup_aeionreservetank",
+                "powerup_missilereservetank",
+                "powerup_powerbomb",
+                "powerup_missilelauncher",
+                "offworld_randovania",
+                "offworld_icemissile",
+                "offworld_powergrip",
+                "offworld_speedbooster",
+                "offworld_missile",
+                "offworld_beam",
+                "offworld_suit",
+                "offworld_archipelago",
+                "offworld_archipelago_blue",
+                "offworld_archipelago_gray"
             ]
         },
         "block_types": {
