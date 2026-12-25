@@ -22,6 +22,9 @@ MODEL_ICON_MAPPING = {
     "offworld_missile": "item_offworld",
     "offworld_beam": "item_offworld",
     "offworld_suit": "item_offworld",
+    "offworld_archipelago": "item_offworld",
+    "offworld_archipelago_blue": "item_offworld",
+    "offworld_archipelago_gray": "item_offworld",
 
     # nothing
     "itemsphere": "item_nothing",
