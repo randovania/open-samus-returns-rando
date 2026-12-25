@@ -804,11 +804,68 @@
             "model": [
                 "offworld_suit"
             ]
+        },
+        {
+            "pickup_type": "actor",
+            "caption": "Sent Item to Archipelago.",
+            "resources": [
+                [
+                    {
+                        "item_id": "ITEM_NONE",
+                        "quantity": 0
+                    }
+                ]
+            ],
+            "pickup_actor": {
+                "scenario": "s000_surface",
+                "actor": "another_pickup41"
+            },
+            "model": [
+                "offworld_archipelago"
+            ]
+        },
+        {
+            "pickup_type": "actor",
+            "caption": "Sent Item to Archipelago (blue).",
+            "resources": [
+                [
+                    {
+                        "item_id": "ITEM_NONE",
+                        "quantity": 0
+                    }
+                ]
+            ],
+            "pickup_actor": {
+                "scenario": "s000_surface",
+                "actor": "another_pickup42"
+            },
+            "model": [
+                "offworld_archipelago_blue"
+            ]
+        },
+        {
+            "pickup_type": "actor",
+            "caption": "Sent Item to Archipelago (gray).",
+            "resources": [
+                [
+                    {
+                        "item_id": "ITEM_NONE",
+                        "quantity": 0
+                    }
+                ]
+            ],
+            "pickup_actor": {
+                "scenario": "s000_surface",
+                "actor": "another_pickup43"
+            },
+            "model": [
+                "offworld_archipelago_gray"
+            ]
         }
     ],
     "energy_per_tank": 100,
     "reveal_map_on_start": false,
-    "game_patches": {},
+    "game_patches": {"skip_opening": true},
     "new_spawn_points": [
         {
             "new_actor": {
@@ -1303,6 +1360,42 @@
                 "z": 0.0
             },
             "collision_camera_name": "collision_camera_000"
+        },
+        {
+            "new_actor": {
+                "actor": "another_pickup41",
+                "scenario": "s000_surface"
+            },
+            "location": {
+                "x": -6300.0,
+                "y": 2100.0,
+                "z": 0.0
+            },
+            "collision_camera_name": "collision_camera_000"
+        },
+        {
+            "new_actor": {
+                "actor": "another_pickup42",
+                "scenario": "s000_surface"
+            },
+            "location": {
+                "x": -6200.0,
+                "y": 2100.0,
+                "z": 0.0
+            },
+            "collision_camera_name": "collision_camera_000"
+        },
+        {
+            "new_actor": {
+                "actor": "another_pickup43",
+                "scenario": "s000_surface"
+            },
+            "location": {
+                "x": -6100.0,
+                "y": 2100.0,
+                "z": 0.0
+            },
+            "collision_camera_name": "collision_camera_000"
         }
     ],
     "hints": [],
@@ -1626,5 +1719,6 @@
             }
         }
     },
-    "configuration_identifier": "Models Testing"
+    "configuration_identifier": "Models Testing",
+    "enable_remote_lua": true
 }
