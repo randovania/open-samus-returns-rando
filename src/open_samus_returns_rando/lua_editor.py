@@ -128,7 +128,9 @@ class LuaEditor:
 
         hashable_progression = "_".join([
             str(
-                hash(f'{item_quantity["item_id"]}_{item_quantity["quantity"]}_{pickup_caption}')
+                hash(
+                    f'{item_quantity["item_id"]}_{item_quantity["quantity"]}_{pickup_caption}_{pickup_sound}'
+                )
             ).replace("-", "MINUS")
             for progressive_stage in pickup_resources
             for item_quantity in progressive_stage
