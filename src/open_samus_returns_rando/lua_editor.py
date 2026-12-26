@@ -395,8 +395,11 @@ class LuaEditor:
         # Full text is splitted and then merged pairwise because we cannot show arbitrary long
         # strings in the game itself => Shows two hints per dialog box
         full_hint_text = hint["text"]
-        splitted_hint = full_hint_text.split("\n")
-        two_hints_list = [lua_util.wrap_string('\\n'.join(it)) for it in zip(splitted_hint[0::2], splitted_hint[1::2])]
+        splitted_hint = full_hint_text.removesuffix("\n").split("\n")
+        two_hints_list = [
+            lua_util.wrap_string('\\n'.join(it))
+            for it in itertools.zip_longest(splitted_hint[0::2], splitted_hint[1::2], fillvalue="")
+        ]
 
         scenario_list[actor] = two_hints_list
 
