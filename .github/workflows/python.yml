@@ -79,7 +79,7 @@ jobs:
         uses: codecov/codecov-action@v7
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
-          slug: randovania/open-prime-hunters-rando
+          slug: randovania/open-samus-returns-rando
           fail_ci_if_error: false
           files: ./coverage.xml
 
