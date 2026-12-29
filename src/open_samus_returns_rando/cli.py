@@ -11,13 +11,11 @@ from open_samus_returns_rando import samus_returns_patcher
 def create_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser()
     parser.add_argument("--input-path", required=True, type=Path,
-                        help="Path to where the extracted Metroid: Samus Returns romfs to randomize can be found.")
-    parser.add_argument("--input-exheader", required=False, type=Path,
-                        help="Path to where the decrypted exheader can be found.")
+                        help="Path to the decrypted Metroid: Samus Returns ROM file (.3ds, .cci, .cia, .cxi or .app).")
     parser.add_argument("--output-path", required=True, type=Path,
                         help="Path to where the modified files will be written to.")
-    parser.add_argument("--input-json", type=Path,
-                        help="Path to the configuration json. If missing, it's read from standard input")
+    parser.add_argument("--input-json", required=True, type=Path,
+                        help="Path to the configuration json.")
     return parser
 
 
