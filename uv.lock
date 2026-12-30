@@ -957,11 +957,11 @@ wheels = [
 
 [[package]]
 name = "types-pyinstaller"
-version = "6.22.1.20261122"
+version = "6.22.1.20261226"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e2/10/2331ffc67c0a3d5b72d1730385fa0dbec28647a2e146a7d4da440c969878/types_pyinstaller-6.22.1.20261122.tar.gz", hash = "sha256:64bf0844eafd581091f5079546d7e1f59937edf450a2f74c128497ee4e57e4bd", size = 21114, upload-time = "2026-11-22T08:58:19.887Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f4/65/3a636bce4a71a31a2f3b8d5485751f0a9b692b38643ee0dc21ac0a55d5db/types_pyinstaller-6.22.1.20261226.tar.gz", hash = "sha256:b017f04ba64cb30227160cf85149f6a595910b2c433e2d012019cdffd458757f", size = 21172, upload-time = "2026-12-26T07:55:45.315Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d2/3c/9d7c485cc4fc1b7924e3336b04d64afba15fc236a7d1b5946d47ddd4fb71/types_pyinstaller-6.22.1.20261122-py3-none-any.whl", hash = "sha256:1b59ff14ffdf36c5c727b5308c22aa6eef86599e9be60e9e282f7508d9d5e8bc", size = 22901, upload-time = "2026-11-22T08:58:19.14Z" },
+    { url = "https://files.pythonhosted.org/packages/17/45/9f9751eefb5686e55513738368df3a169ea93dcbf1eb1b1e2f9c509934c4/types_pyinstaller-6.22.1.20261226-py3-none-any.whl", hash = "sha256:e10e9992ac35f59612e3d78d429dd6e1aed9c249d70ca3cb3b908c7138180e3b", size = 22884, upload-time = "2026-12-26T07:55:44.308Z" },
 ]
 
 [[package]]
