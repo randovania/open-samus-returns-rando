@@ -524,6 +524,42 @@ ALL_MODEL_DATA: dict[str, ModelData] = {
             "actors/items/offworld_suit/models/textures/offworldsuit_d.bctex",
         ),
     ),
+    "offworld_archipelago": ModelData(
+        bcmdl_path="actors/items/offworld_ap/models/offworld_ap.bcmdl",
+        dependencies=(
+            "actors/items/offworld_ap/models/offworld_ap.bcmdl",
+            "actors/items/offworld_ap/models/textures/offworldap_d.bctex",
+            "actors/items/offworld_ap/animations/swing.bcskla",
+        ),
+        action_sets=ActionSets(
+            animation_id=90,
+            bcskla_path="actors/items/offworld_ap/animations/swing.bcskla",
+        ),
+    ),
+    "offworld_archipelago_blue": ModelData(
+        bcmdl_path="actors/items/offworld_ap_blue/models/offworld_ap_blue.bcmdl",
+        dependencies=(
+            "actors/items/offworld_ap_blue/models/offworld_ap_blue.bcmdl",
+            "actors/items/offworld_ap_blue/models/textures/offworldapblue_d.bctex",
+            "actors/items/offworld_ap/animations/swing.bcskla",
+        ),
+        action_sets=ActionSets(
+            animation_id=90,
+            bcskla_path="actors/items/offworld_ap/animations/swing.bcskla",
+        ),
+    ),
+    "offworld_archipelago_gray": ModelData(
+        bcmdl_path="actors/items/offworld_ap_gray/models/offworld_ap_gray.bcmdl",
+        dependencies=(
+            "actors/items/offworld_ap_gray/models/offworld_ap_gray.bcmdl",
+            "actors/items/offworld_ap_gray/models/textures/offworldapgray_d.bctex",
+            "actors/items/offworld_ap/animations/swing.bcskla",
+        ),
+        action_sets=ActionSets(
+            animation_id=90,
+            bcskla_path="actors/items/offworld_ap/animations/swing.bcskla",
+        ),
+    ),
 }
 
 
