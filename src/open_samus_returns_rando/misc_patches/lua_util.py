@@ -44,8 +44,10 @@ def lua_convert(data: typing.Any, wrap_strings: bool = False) -> str:
         return wrap_string(data)
     return str(data)
 
-def wrap_string(data: str) -> str:
-    return f'"{data}"'
+def wrap_string(data: str | float) -> str:
+    """Converts plain text or a number to a quoted Lua string. Escapes the text, so it must not be escaped already."""
+    escaped = str(data).replace("\\", "\\\\").replace('"', '\\"').replace("\r", "\\r").replace("\n", "\\n")
+    return f'"{escaped}"'
 
 
 def create_script_copy(editor: FileTreeEditor, path: str) -> None:

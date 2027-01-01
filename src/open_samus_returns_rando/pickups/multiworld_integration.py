@@ -27,5 +27,5 @@ def get_lua_for_item(progression: list[list[dict[str, str | int]]], region_name:
 
     progression_as_lua = lua_convert(progression, True)
     return (f'{parent_content}\nMultiworldPickup.OnPickedUp({progression_as_lua},nil,{region_name})'
-            .replace("\n", "\\\n").replace("'", "\\'")
+            .replace("\\", "\\\\").replace("\n", "\\\n").replace("'", "\\'")
     )

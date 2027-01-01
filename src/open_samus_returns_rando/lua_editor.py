@@ -170,7 +170,7 @@ class LuaEditor:
             "resources": resources,
             "parent": parent,
             "parent_lua": lua_util.wrap_string(parent_file_name),
-            "caption": lua_util.wrap_string(pickup_caption.replace("\n", "\\n")),
+            "caption": lua_util.wrap_string(pickup_caption),
             "sound": lua_util.wrap_string(sound),
         }
 
@@ -396,7 +396,7 @@ class LuaEditor:
         # strings in the game itself => Shows two hints per dialog box
         full_hint_text = hint["text"]
         splitted_hint = full_hint_text.split("\n")
-        two_hints_list = [lua_util.wrap_string('\\n'.join(it)) for it in zip(splitted_hint[0::2], splitted_hint[1::2])]
+        two_hints_list = [lua_util.wrap_string('\n'.join(it)) for it in zip(splitted_hint[0::2], splitted_hint[1::2])]
 
         scenario_list[actor] = two_hints_list
 
